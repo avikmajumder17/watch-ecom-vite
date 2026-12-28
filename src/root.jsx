@@ -1,4 +1,4 @@
-import { Link, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 
 import { Header } from "./components/Layout/Header/Header";
 import { Footer } from "./components/Layout/Footer/Footer";
@@ -21,7 +21,7 @@ const Root = () => {
                 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
                 <title>Watch Ecom Vite Project</title>
                 <Meta />
-                <Link />
+                <Links />
             </head>
             <body>
                 <Header />
