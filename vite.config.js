@@ -4,5 +4,10 @@ import { defineConfig } from 'vite';
 
 
 export default defineConfig({
-  plugins: [reactRouter()]
+  plugins: [reactRouter()],
+  css: {
+    lightningcss: {
+      errorRecovery: true
+    }
+  }
 });

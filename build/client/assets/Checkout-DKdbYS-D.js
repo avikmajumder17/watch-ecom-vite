@@ -1,0 +1,1 @@
+import{A as e,t}from"./jsx-runtime-DLuuot4G.js";var n=t(),r=e(()=>n.jsx(`div`,{children:`Checkout`}));export{r as default};
