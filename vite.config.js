@@ -1,10 +1,11 @@
 import { reactRouter } from "@react-router/dev/vite";
+import netlifyReactRouter from "@netlify/vite-plugin-react-router";
 import { defineConfig } from 'vite';
 
 
 
 export default defineConfig({
-  plugins: [reactRouter()],
+  plugins: [reactRouter(), netlifyReactRouter()],
   css: {
     lightningcss: {
       errorRecovery: true
